@@ -1,0 +1,218 @@
+{
+	"info": {
+		"_postman_id": "smart-bus-pass-tasgaon-2026",
+		"name": "SmartBusPass-Tasgaon REST API",
+		"description": "Comprehensive Postman collection for testing Smart Bus Pass Management and Real-Time Bus Tracking System for Tasgaon Taluka.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Authentication",
+			"item": [
+				{
+					"name": "Login - Admin",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"admin@tasgaonbus.com\",\n    \"password\": \"password123\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/auth/login",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "auth", "login"]
+						}
+					}
+				},
+				{
+					"name": "Login - Conductor",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"conductor@tasgaonbus.com\",\n    \"password\": \"password123\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/auth/login",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "auth", "login"]
+						}
+					}
+				},
+				{
+					"name": "Login - Passenger",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"passenger@tasgaonbus.com\",\n    \"password\": \"password123\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/auth/login",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "auth", "login"]
+						}
+					}
+				},
+				{
+					"name": "Register New Passenger",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fullName\": \"Sachin More\",\n    \"email\": \"sachin@gmail.com\",\n    \"phoneNumber\": \"9822998877\",\n    \"password\": \"password123\",\n    \"aadharNumber\": \"998877665544\",\n    \"villageId\": 2,\n    \"address\": \"Main Chowk, Savlaj\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/auth/register",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "auth", "register"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "2. Transit Master & Public APIs",
+			"item": [
+				{
+					"name": "Get Tasgaon Villages",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "http://localhost:8080/api/v1/transit/villages",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "transit", "villages"]
+						}
+					}
+				},
+				{
+					"name": "Get Bus Stops",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "http://localhost:8080/api/v1/transit/stops",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "transit", "stops"]
+						}
+					}
+				},
+				{
+					"name": "Get Routes",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "http://localhost:8080/api/v1/transit/routes",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "transit", "routes"]
+						}
+					}
+				},
+				{
+					"name": "Search Routes by Stops",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "http://localhost:8080/api/v1/transit/routes/search?sourceStopId=1&destinationStopId=5",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "transit", "routes", "search"],
+							"query": [
+								{ "key": "sourceStopId", "value": "1" },
+								{ "key": "destinationStopId", "value": "5" }
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "3. Live Tracking Telemetry",
+			"item": [
+				{
+					"name": "Get All Active Buses in Tasgaon",
+					"request": {
+						"method": "GET",
+						"url": {
+							"raw": "http://localhost:8080/api/v1/tracking/buses",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "tracking", "buses"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "4. Conductor Scanner & Verification",
+			"item": [
+				{
+					"name": "Verify Pass (Valid Demo)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{conductor_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"qrData\": \"PASS-TSG-2026-0001\",\n    \"busId\": 1\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/v1/conductor/verify",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "v1", "conductor", "verify"]
+						}
+					}
+				}
+			]
+		}
+	]
+}

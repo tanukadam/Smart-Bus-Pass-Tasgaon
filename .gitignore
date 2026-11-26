@@ -1,0 +1,35 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/
+target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup
+._backup_20261030/
+
+# Logs
+*.log
+
+# Unnecessary Mess project files
+Mess_Management_Research_Paper.docx
+create_mess_research_paper_docx.ps1
+fig1_mess_arch.png
+fig2_mess_perf.png
+mess_paper_content.xml
+
+
+# Uploaded user documents and generated QR codes
+backend/uploads/

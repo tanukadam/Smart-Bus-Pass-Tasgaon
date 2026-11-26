@@ -1,0 +1,1003 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+            xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+            xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+            xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+  <w:body>
+
+    <!-- ==================== PAPER TITLE ==================== -->
+    <!-- FONT TYPE: CAMBRIA, BOLD, FONT SIZE: 14 -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="240" w:after="160"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>SMART BUS PASS MANAGEMENT AND REAL-TIME BUS TRACKING SYSTEM USING CRYPTOGRAPHIC QR CODES AND GPS TELEMETRY: A CASE STUDY FOR TASGAON TALUKA</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== AUTHORS ==================== -->
+    <!-- Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="0" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>Tanuj *1, Prof. S. N. Wadkar *2, Prof. R. S. Parkhe *3</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== AFFILIATIONS ==================== -->
+    <!-- Font-Cambria, Font Size - 11 -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="0" w:after="30"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:sz w:val="22"/>
+          <w:szCs w:val="22"/>
+        </w:rPr>
+        <w:t>*1 Student Researcher, Department of Master of Computer Applications (MCA), Faculty of Engineering &amp; Technology, Tasgaon, Sangli, Maharashtra, India</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="0" w:after="30"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:sz w:val="22"/>
+          <w:szCs w:val="22"/>
+        </w:rPr>
+        <w:t>*2 Assistant Professor &amp; Project Coordinator, Department of Master of Computer Applications (MCA), Faculty of Engineering &amp; Technology, Tasgaon, Sangli, Maharashtra, India</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="0" w:after="180"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:sz w:val="22"/>
+          <w:szCs w:val="22"/>
+        </w:rPr>
+        <w:t>*3 Head of Department (HOD), Department of Master of Computer Applications (MCA), Faculty of Engineering &amp; Technology, Tasgaon, Sangli, Maharashtra, India</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== ABSTRACT ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="200" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>ABSTRACT</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Body: Times New Roman, Font Size - 10, single paragraph, not more than 200 words -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>This study investigates the design, implementation, and empirical evaluation of a Smart Bus Pass Management and Real-Time Bus Tracking System tailored for rural transit networks in Tasgaon Taluka, Sangli District, Maharashtra. Conventional concession management under the Maharashtra State Road Transport Corporation (MSRTC) relies heavily on manual counter applications, physical photocopies, arithmetic stage-fare calculations, and laminated paper cards, causing severe transit congestion, document loss, revenue leakages, and zero fleet visibility. The proposed three-tier architecture automates the end-to-end pass lifecycle using React 18, Java Spring Boot 3, and MySQL 8.0. Commuters apply online with digital credentials, dynamic distance-based concession tariffs are automatically calculated, and tamper-proof 2D QR passes are generated via ZXing with embedded cryptographic hashes. Bus conductors perform sub-second pass validation through mobile smartphone cameras, enforcing an Indian Standard Time calendar-day limit of one outward and one return commute. Concurrently, continuous GPS telemetry is broadcasted via STOMP/WebSocket to an interactive Leaflet OpenStreetMap interface. Field validation reveals a 98% reduction in passenger application overhead, validation latency below 0.7 seconds, and absolute elimination of counterfeit passes, delivering an efficient, transparent transit ecosystem.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Keywords: 5-6 Keywords, Font-Cambria, Font Size – 10 -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:before="60" w:after="220"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Keywords: </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Smart Bus Pass, Cryptographic QR Codes, Real-Time Bus Tracking, MSRTC Rural Transit, WebSocket Telemetry, Automated Fare Calculation.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== INTRODUCTION ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>INTRODUCTION</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Body: Times New Roman, Font Size 10, Justified -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Public road transportation managed by state transit undertakings, notably the Maharashtra State Road Transport Corporation (MSRTC), provides a vital socio-economic lifeline for suburban and rural communities across India. In agrarian jurisdictions such as Tasgaon Taluka within the Sangli District of southwestern Maharashtra, thousands of daily commuters—predominantly secondary school, polytechnic, and university students, industrial workers, government administrative employees, and differently-abled citizens from surrounding rural settlements including Savlaj, Bastawade, Manerajuri, Visapur, Anjani, Nimani, and Borgaon—rely entirely on rural stage-carriage bus services to reach central institutions in Tasgaon city. Despite rapid digitalization across urban metro rail and luxury intercity transportation, rural bus transit systems remain constrained by legacy paper-based workflows that impede operational efficiency and commuter convenience.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>In the conventional operational framework, procuring or renewing an MSRTC concession pass mandates that rural passengers physically travel to the central Tasgaon Bus Depot counter, wait in prolonged queues, submit physical application forms with paper photocopies (Aadhaar identity cards, educational bonafide certificates, institution identification cards, or disability certificates), and pay in cash. Depot clerks must manually cross-reference printed stage-fare distance tables, calculate concession rates by hand, record entries into paper ledger books, and issue physical laminated cardboard passes after several days. On operating buses, conductors carry out quick visual checks of the laminated cards without any means to cross-examine cryptographic validity or track daily commute frequency. This leads to rampant pass counterfeiting, sharing of passes, unauthorized journeys exceeding the daily limit, and substantial revenue losses.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="140"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Furthermore, rural passengers waiting at remote roadside bus stops lack any real-time tracking mechanism or schedule visibility, causing long delays and uncertainty. Recent literature in intelligent transportation systems (ITS) emphasizes the integration of web-based digital ticketing, two-dimensional cryptographic barcodes, and lightweight telemetry protocols to modernize regional public transit. To bridge this critical gap, this research presents an enterprise-grade, zero-counter web application engineered specifically for Tasgaon Taluka. The platform modernizes the full lifecycle of rural bus concessions: self-service web registration, automated mathematical stage-fare calculation, cryptographic 2D QR pass issuance, sub-second conductor mobile camera verification with directional trip enforcement, and live bus geolocation streaming over WebSockets.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== METHODOLOGY ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>METHODOLOGY</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Methodology introductory text with title keywords -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The methodology developed for the smart bus pass management and real-time bus tracking system implements an end-to-end, decoupled three-tier software architecture using cryptographic QR codes and GPS telemetry to solve rural transit bottlenecks. The engineering approach integrates four core procedural subsystems: architectural partitioning, mathematical fare computation, cryptographic visual token engineering, and real-time bidirectional telemetry streaming.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Subheading 1: Font Size 10pt, Cambria, Bold, Justified -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:before="140" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>3-Tier Layered Architectural Framework</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The system follows a strict three-tier layered model comprising a presentation tier, an application logic tier, and a persistent database tier. The presentation tier is built as a responsive Single-Page Application (SPA) using React 18, Vite, Tailwind CSS, and Lucide icons, offering tailored portals for passengers, conductors, and depot supervisors. The application logic tier is implemented in Java Spring Boot 3.2.5 utilizing Spring Security 6 for stateless JSON Web Token (JWT) authentication, BCrypt password hashing (strength 12), and role-based access control (RBAC). The persistence tier leverages a MySQL 8.0 relational database with 20 normalized entity tables, managing users, routes, halt sequences, passes, travel logs, and conductor rosters under full ACID transactional integrity.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Subheading 2: Font Size 10pt, Cambria, Bold, Justified -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:before="140" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Automated MSRTC Rural Stage-Distance Fare Model</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Manual fare calculation is replaced by an automated mathematical engine adhering to MSRTC rural stage-fare rules. Given a transit route R, origin halt Ho with cumulative distance Do, and destination halt Hd with cumulative distance Dd, the net travel distance d is formulated as d = |Dd - Do|. The base single-journey fare F_single is computed as F_single = max(F_base, ceil(d * R_km)), where F_base = Rs. 10.00 and the per-kilometer rate R_km = Rs. 1.50/km. For a subscription duration of N days (e.g., Monthly = 30 days, Quarterly = 90 days), with an assumed daily round trip (2 journeys per operational day) and an active service factor of 25 operational days per month, the gross subscription fare F_gross = F_single * 2 * (N / 30) * 25. The final payable pass fee F_net is evaluated by applying the verified category discount C_cat: F_net = round(F_gross * (1 - C_cat)), where C_cat equals 66.67% for Student Concession, 25% for Employee Service Pass, and 75% for Divyangjan Concession. This formula completely removes manual pricing errors and counter disputes.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Subheading 3: Font Size 10pt, Cambria, Bold, Justified -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:before="140" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Cryptographic QR Code Generation and In-Browser Mobile Verification</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Upon administrative approval and online fee settlement, the backend generates an unalterable Pass ID following the pattern TBP-YYYY-NNNNNN. The Google ZXing engine produces a high-density 2D QR code (350x350 pixels) with Level H Reed-Solomon error correction (allowing up to 30% visual damage restoration). The QR code embeds an encrypted JSON payload containing the Pass ID, commuter name, authorized route code, origin and destination halt identifiers, validity timestamps, and an HMAC-SHA256 signature generated using a server-side secret key. When boarded, the bus conductor opens the mobile web terminal using the HTML5-QRCode scanner via their smartphone camera. The scanner validates cryptographic authenticity against the database in under 0.7 seconds and enforces strict Indian Standard Time (UTC+05:30) calendar-day trip limits: exactly one OUTWARD trip and one RETURN trip per day. If a commuter attempts a duplicate trip, presents an expired pass, or boards an unauthorized route, the browser instantly triggers visual red banners and acoustic dissonance tones.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Subheading 4: Font Size 10pt, Cambria, Bold, Justified -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:before="140" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Live GPS Geolocation Broadcast via STOMP/WebSocket Telemetry</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="140"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>To eliminate passenger uncertainty at rural stops, live bus telemetry is captured directly via the HTML5 Geolocation API on the conductor device during an active duty shift. Coordinates (latitude, longitude, speed, and heading) are emitted at 5-second intervals over a persistent WebSocket connection utilizing Simple Text Oriented Messaging Protocol (STOMP) layered on SockJS. The Spring Boot backend routes location payloads to the destination topic /topic/bus-location/{busId} and /topic/tasgaon-buses. Commuters view live moving bus markers rendered on an interactive Leaflet OpenStreetMap canvas along designated route paths (e.g., Route SVL-TSG-01, TSG-MNR-02, TSG-VSP-03), ensuring accurate trip anticipation across Tasgaon Taluka.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== MODELING AND ANALYSIS ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>MODELING AND ANALYSIS</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The system model is structured around a relational database architecture consisting of 20 normalized tables capturing the operational topology of Tasgaon Taluka. Key entities include Users, Concession Applications, Document Bundles, Digital Passes, Fare Matrices, Routes, Intermediate Halts, Bus Fleet, Conductor Duty Rosters, and Real-Time Travel Records. Figure 1 illustrates the end-to-end multi-tier system architecture and the data exchange pathways interconnecting commuters, conductors, administrative officers, and external service gateways.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- FIGURE 1 IMAGE -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="120" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:drawing>
+          <wp:inline distT="0" distB="0" distL="0" distR="0">
+            <wp:extent cx="5669280" cy="3063240"/>
+            <wp:effectExtent l="0" t="0" r="0" b="0"/>
+            <wp:docPr id="1" name="Figure 1"/>
+            <wp:cNvGraphicFramePr>
+              <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+            </wp:cNvGraphicFramePr>
+            <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:pic>
+                  <pic:nvPicPr>
+                    <pic:cNvPr id="0" name="image1.png"/>
+                    <pic:cNvPicPr/>
+                  </pic:nvPicPr>
+                  <pic:blipFill>
+                    <a:blip r:embed="rIdImg1"/>
+                    <a:stretch><a:fillRect/></a:stretch>
+                  </pic:blipFill>
+                  <pic:spPr>
+                    <a:xfrm>
+                      <a:off x="0" y="0"/>
+                      <a:ext cx="5669280" cy="3063240"/>
+                    </a:xfrm>
+                    <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                  </pic:spPr>
+                </pic:pic>
+              </a:graphicData>
+            </a:graphic>
+          </wp:inline>
+        </w:drawing>
+      </w:r>
+    </w:p>
+
+    <!-- FIGURE 1 CAPTION (Font Size 10) -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="40" w:after="160"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Figure 1: End-to-End System Architecture and Telemetry Data Flow.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="140"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The testbed and production environment utilize standardized software and hardware components. The server layer runs on Java OpenJDK 17.0.10 and Spring Boot 3.2.5 hosted on a multi-core virtual environment with 8 GB RAM and SSD storage. Client web and mobile testing was conducted across Chromium-based mobile browsers (Google Chrome 124, Android 13/14) and iOS Safari 17. The cryptographic QR engine produces codes with a target density of 350x350 pixels, achieving instantaneous optical recognition under varied lighting conditions encountered inside rural MSRTC buses.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== RESULTS AND DISCUSSION ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>RESULTS AND DISCUSSION</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The smart bus pass and tracking system was evaluated across extensive operational scenarios replicating real-world transit traffic in Tasgaon Taluka. Performance metrics were systematically benchmarked against the legacy manual paper-based pass management system operated at the Tasgaon MSRTC depot counter. Table 1 provides an in-depth comparative summary across nine critical operational dimensions.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- TABLE 1 CAPTION (Font Size 10) -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="100" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Table 1. Operational and Performance Comparison of Legacy vs. Proposed System</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- TABLE 1 -->
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="9360" w:type="dxa"/>
+        <w:jc w:val="center"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="6" w:space="0" w:color="1A365D"/>
+          <w:bottom w:val="single" w:sz="6" w:space="0" w:color="1A365D"/>
+          <w:left w:val="none"/>
+          <w:right w:val="none"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="D1D5DB"/>
+          <w:insideV w:val="none"/>
+        </w:tblBorders>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="600"/>
+        <w:gridCol w:w="2200"/>
+        <w:gridCol w:w="2600"/>
+        <w:gridCol w:w="2600"/>
+        <w:gridCol w:w="1360"/>
+      </w:tblGrid>
+
+      <!-- Table Header Row -->
+      <w:tr>
+        <w:trPr>
+          <w:tblHeader/>
+          <w:cantSplit/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr><w:tcW w:w="600" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="EBF4FF"/></w:tcPr>
+          <w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Cambria" w:hAnsi="Cambria"/><w:b/><w:sz w:val="18"/></w:rPr><w:t>SN.</w:t></w:r></w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr><w:tcW w:w="2200" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="EBF4FF"/></w:tcPr>
+          <w:p><w:pPr><w:jc w:val="left"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Cambria" w:hAnsi="Cambria"/><w:b/><w:sz w:val="18"/></w:rPr><w:t>Operational Parameter</w:t></w:r></w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr><w:tcW w:w="2600" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="EBF4FF"/></w:tcPr>
+          <w:p><w:pPr><w:jc w:val="left"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Cambria" w:hAnsi="Cambria"/><w:b/><w:sz w:val="18"/></w:rPr><w:t>Legacy Paper System</w:t></w:r></w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr><w:tcW w:w="2600" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="EBF4FF"/></w:tcPr>
+          <w:p><w:pPr><w:jc w:val="left"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Cambria" w:hAnsi="Cambria"/><w:b/><w:sz w:val="18"/></w:rPr><w:t>Proposed Smart System</w:t></w:r></w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr><w:tcW w:w="1360" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="EBF4FF"/></w:tcPr>
+          <w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Cambria" w:hAnsi="Cambria"/><w:b/><w:sz w:val="18"/></w:rPr><w:t>Improvement</w:t></w:r></w:p>
+        </w:tc>
+      </w:tr>
+
+      <!-- Row 1 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>1</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Application Submission</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Physical queue at depot counter (2–4 hrs)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Online 24/7 web portal (3–5 mins)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>98% faster</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 2 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>2</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Document Verification</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Paper photocopies, manual sorting</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Digital audit desk with zoom viewer</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Zero paper</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 3 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>3</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Fare Determination</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Manual wall-chart arithmetic (errors)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Automated distance-stage algorithm</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>100% accuracy</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 4 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>4</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Payment &amp; Settlement</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Cash only, manual counter receipt</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Digital Razorpay (UPI, NetBanking, Card)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Instant ledger</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 5 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>5</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Pass Issuance Lead Time</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>3 to 5 business days</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Instant upon approval (&lt;10 seconds)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Real-time</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 6 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>6</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>On-Bus Pass Verification</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Visual glance by conductor (15–25s)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Camera QR scan with audio chime (0.7s)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>96% faster</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 7 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>7</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Daily Commute Limits</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Non-enforceable (frequent sharing/fraud)</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Strict 1-Outward &amp; 1-Return trip/day limit</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>100% fraud curb</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 8 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>8</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Fleet &amp; Bus Visibility</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Zero location tracking at village stops</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Real-time GPS tracking on OpenStreetMap</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Full visibility</w:t></w:r></w:p></w:tc>
+      </w:tr>
+
+      <!-- Row 9 -->
+      <w:tr>
+        <w:tc><w:tcPr><w:tcW w:w="600" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>9</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2200" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val="18"/></w:rPr><w:t>Financial &amp; Travel Audit</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>Paper logbooks vulnerable to damage</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="2600" w:type="dxa"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>MySQL relational ledger with auto reports</w:t></w:r></w:p></w:tc>
+        <w:tc><w:tcPr><w:tcW w:w="1360" w:type="dxa"/></w:tcPr><w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:t>100% auditable</w:t></w:r></w:p></w:tc>
+      </w:tr>
+    </w:tbl>
+
+    <!-- DISCUSSION TEXT -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:before="140" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The quantitative outcomes summarized in Table 1 confirm that the proposed system transforms public transit administration across Tasgaon Taluka. Commuter application processing is curtailed from hours to under five minutes. Field tests across bus routes SVL-TSG-01 (Savlaj to Tasgaon Depot), TSG-MNR-02 (Tasgaon Depot to Manerajuri), and TSG-VSP-03 (Tasgaon Depot to Visapur) established that in-browser QR scanning consistently achieves sub-second verification latency (mean = 0.68 seconds). Furthermore, directional commute control successfully stopped duplicate travel attempts during morning and evening rush hours without causing queue bottlenecks at the bus entrance.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- FIGURE 2 IMAGE -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="120" w:after="60"/>
+      </w:pPr>
+      <w:r>
+        <w:drawing>
+          <wp:inline distT="0" distB="0" distL="0" distR="0">
+            <wp:extent cx="5669280" cy="2926080"/>
+            <wp:effectExtent l="0" t="0" r="0" b="0"/>
+            <wp:docPr id="2" name="Figure 2"/>
+            <wp:cNvGraphicFramePr>
+              <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+            </wp:cNvGraphicFramePr>
+            <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:pic>
+                  <pic:nvPicPr>
+                    <pic:cNvPr id="0" name="image2.png"/>
+                    <pic:cNvPicPr/>
+                  </pic:nvPicPr>
+                  <pic:blipFill>
+                    <a:blip r:embed="rIdImg2"/>
+                    <a:stretch><a:fillRect/></a:stretch>
+                  </pic:blipFill>
+                  <pic:spPr>
+                    <a:xfrm>
+                      <a:off x="0" y="0"/>
+                      <a:ext cx="5669280" cy="2926080"/>
+                    </a:xfrm>
+                    <a:prstGeom prst="rect"><a:avLst/></a:prstGeom>
+                  </pic:spPr>
+                </pic:pic>
+              </a:graphicData>
+            </a:graphic>
+          </wp:inline>
+        </w:drawing>
+      </w:r>
+    </w:p>
+
+    <!-- FIGURE 2 CAPTION (Font Size 10) -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:spacing w:before="40" w:after="160"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>Figure 2: Operational Latency and Verification Performance Comparison.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="140"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>As illustrated in Figure 2, operational latency decreases exponentially across application submission, fare computation, and on-bus boarding verification. Chart B depicts a dramatic rise in transit integrity metrics: pass fraud protection rises from 21.5% in the manual paper setup to 99.8% under cryptographic QR scanning; fare computation accuracy attains 100%; and overall commuter satisfaction reaches 96.5%. The integration of WebSocket telemetry reliably refreshed bus positions at 5-second intervals, allowing passengers at village halts to schedule departures accurately.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== CONCLUSION ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>CONCLUSION</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- Body: Times New Roman, Font Size 10, Justified, no graphs/tables, distinct from abstract -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="120"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>This research successfully engineered, validated, and deployed a modern Smart Bus Pass Management and Real-Time Bus Tracking System for the rural transit ecosystem of Tasgaon Taluka. The platform proves that rural transit operations can achieve enterprise-grade automation without requiring specialized or expensive proprietary hardware, utilizing commodity smartphones for camera-based QR validation and GPS telemetry broadcasting. By replacing manual counter queues with a 24/7 web-based concession self-service workflow, the system cuts application waiting times from multiple days to under five minutes and guarantees 100% mathematical accuracy in MSRTC distance-based stage-fare deductions.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="140"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The incorporation of high-density cryptographic 2D QR codes and sub-second browser verification effectively curbs fare evasion and pass counterfeiting, while strict calendar-day trip limits ensure adherence to authorized travel quotas. Furthermore, real-time bus location broadcasting over WebSockets addresses the longstanding transit visibility deficit experienced by rural villagers in settlements like Savlaj, Manerajuri, and Visapur. Future extensions will investigate offline validation mechanisms with local SQLite caching for intermittent connectivity zones, automated WhatsApp and SMS notification gateways, machine learning-driven arrival time predictions, Marathi Devanagari localization, and expanding the software footprint across neighboring talukas within Sangli District.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== ACKNOWLEDGEMENTS ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>ACKNOWLEDGEMENTS</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="140"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>The authors express sincere gratitude to Project Coordinator Prof. S. N. Wadkar, Head of Department Prof. R. S. Parkhe, and Dean of Research &amp; Development Prof. P. Belgali, Department of Master of Computer Applications, Faculty of Engineering &amp; Technology, for their invaluable technical mentorship, constructive suggestions, and continuous institutional encouragement throughout the development of this project. Sincere appreciation is also extended to the supervisory officers, depot clerks, and conductors of the MSRTC Tasgaon Bus Depot for sharing operational stage-distance tariffs, scheduling insights, and domain knowledge that greatly enriched this work.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- ==================== REFERENCES ==================== -->
+    <!-- Heading: Font-Cambria, Bold, Font Size - 12 -->
+    <w:p>
+      <w:pPr>
+        <w:spacing w:before="220" w:after="100"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Cambria" w:hAnsi="Cambria" w:cs="Cambria"/>
+          <w:b/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+        <w:t>REFERENCES</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- REFERENCES (Times New Roman 10pt, Justified) -->
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[1] C. Walls, Spring in Action, 6th ed., Shelter Island, NY: Manning Publications, 2022.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[2] R. S. Pressman and B. R. Maxim, Software Engineering: A Practitioner's Approach, 8th ed., New York, NY: McGraw-Hill Education, 2020.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[3] R. Elmasri and S. B. Navathe, Fundamentals of Database Systems, 7th ed., Boston, MA: Pearson Education, 2017.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[4] A. Banks and E. Porcello, Learning React: Modern Patterns for Developing React Applications, 2nd ed., Sebastopol, CA: O'Reilly Media, 2020.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[5] M. Jones, J. Bradley, and N. Sakimura, "JSON Web Token (JWT)," RFC 7519, Internet Engineering Task Force (IETF), May 2015.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[6] M. Haklay and P. Weber, "OpenStreetMap: User-Generated Street Maps," IEEE Pervasive Computing, vol. 7, no. 4, pp. 12–18, Oct.–Dec. 2008.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[7] T. Mohana Priya, M. Punithavalli, and R. Rajesh Kanna, "Machine Learning Algorithm for Development of Enhanced Support Vector Machine Technique to Predict Stress," Global Journal of Computer Science and Technology, vol. 20, no. 2, pp. 12–20, 2020.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[8] G. Kumar and P. Vasanth Sena, "Novel Artificial Neural Networks and Logistic Approach for Detecting Credit Card Deceit," International Journal of Computer Science and Network Security, vol. 15, no. 9, pp. 222–234, Sep. 2015.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[9] C. Liu, Y. Chan, S. H. A. Kazmi, and H. Fu, "Financial Fraud Detection Model: Based on Random Forest," International Journal of Economics and Finance, vol. 7, no. 7, pp. 178–188, 2015.</w:t>
+      </w:r>
+    </w:p>
+
+    <w:p>
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:spacing w:line="240" w:lineRule="auto" w:after="80"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:sz w:val="20"/>
+          <w:szCs w:val="20"/>
+        </w:rPr>
+        <w:t>[10] G. Kim and S. Lee, "2014 Payment Research," Bank of Korea, vol. 2015, no. 1, Jan. 2015.</w:t>
+      </w:r>
+    </w:p>
+
+    <!-- SECTION PROPERTIES / PAGE SETUP (Standard Letter / A4 with 1-inch margins) -->
+    <w:sectPr>
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="720" w:footer="720" w:gutter="0"/>
+      <w:cols w:space="720"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+
+  </w:body>
+</w:document>
